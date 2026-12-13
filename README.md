@@ -2,8 +2,8 @@
 
 | Категории | Јадења по категорија |
 | :---: | :---: |
-| ![Категории](screenshots/categories.png) | ![Јадења](screenshots/meals.jpg) |
+| ![Категории](screenshots/categories.png) | ![Јадења](screenshots/meals.png) |
 
 | Детали за рецепт (Состојки) | Детали за рецепт (Инструкции) |
 | :---: | :---: |
-| ![Детали 1](screenshots/detail1.jpg) | ![Детали 2](screenshots/detail2.png) |
+| ![Детали 1](screenshots/detail1.png) | ![Детали 2](screenshots/detail2.png) |
